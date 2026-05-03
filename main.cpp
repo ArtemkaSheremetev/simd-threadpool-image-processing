@@ -247,8 +247,8 @@ int main(int argc, char** argv) {
     }
 
     const unsigned hw = std::max(1u, std::thread::hardware_concurrency());
-    const unsigned pool_threads = std::min(6u, hw); //
-    ThreadPool pool(4);
+    const unsigned pool_threads = std::min(6u, hw);
+    ThreadPool pool(pool_threads);
 
     std::cout << "Найдено PNG: " << pngs.size()
               << " в папке " << images_dir
